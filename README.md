@@ -12,7 +12,7 @@ meaning.
 
 | | |
 |---|---|
-| **Live app** | `https://<your-project>.vercel.app` |
+| **Live app** | `https://dhrishyam-quad-robots.vercel.app` |
 | **API** | https://dhrishyam-quadrobots.onrender.com (`/healthz`, `/docs`) |
 | **Team** | QuadRobots |
 
